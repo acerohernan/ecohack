@@ -45,3 +45,14 @@ pnpm create vite utils --template vanilla-ts
 cd utils/
 pnpm install
 npm pkg set scripts.dev="pnpm run build --watch"
+
+## Main apps commands
+
+pnpm create vite
+
+nest new api
+
+## Frontend Setup
+
+- react-router-dom
+- shadcn
